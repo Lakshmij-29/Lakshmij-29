@@ -1,4 +1,4 @@
-# 💫 About Me:
+# HI, I AM LAKSHMI J:
 I'm Currently Persuing B.Tech in CSE (Data Science)<br>I'm Currently Learning MySQL and Python<br>All my Projects are Available in my Github and LinkedIn.<br>
 
 
